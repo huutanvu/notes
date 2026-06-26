@@ -1,0 +1,196 @@
+{
+  "main": {
+    "id": "a3218e6fdd5f0e4b",
+    "type": "split",
+    "children": [
+      {
+        "id": "82d056623967c1a6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "98d9aaf236492a13",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "done/20260626_1106_create-new-obsidian-vault-for-learning-german.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "20260626_1106_create-new-obsidian-vault-for-learning-german"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1ccc65808333de0e",
+    "type": "split",
+    "children": [
+      {
+        "id": "e3de9b0588ee3ab2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3078071e58ceb949",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f41b9775b6fbf06d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "5e29d6064b5dc542",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "60a4bf87837f5253",
+    "type": "split",
+    "children": [
+      {
+        "id": "ae71925515d5ff6d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "88e7eac83023b35d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "done/20260626_1106_create-new-obsidian-vault-for-learning-german.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 20260626_1106_create-new-obsidian-vault-for-learning-german"
+            }
+          },
+          {
+            "id": "7ca22d6de7a8e8d9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "done/20260626_1106_create-new-obsidian-vault-for-learning-german.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 20260626_1106_create-new-obsidian-vault-for-learning-german"
+            }
+          },
+          {
+            "id": "fe2ceb2c869ce37b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "45d71797fc954ba5",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "9df268731fa17c04",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "done/20260626_1106_create-new-obsidian-vault-for-learning-german.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 20260626_1106_create-new-obsidian-vault-for-learning-german"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "98d9aaf236492a13",
+  "lastOpenFiles": [
+    "inbox/20260626_1106_create-new-obsidian-vault-for-learning-german.md",
+    "done/20260626_1106_create-new-obsidian-vault-for-learning-german.md",
+    "inbox/20260626_1103_learn-claude-cowork-and-antigravity-cli.md",
+    "done",
+    "permanent",
+    "inbox",
+    "Untitled.base"
+  ]
+}
